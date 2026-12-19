@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg width="13px" height="24px" viewBox="0 0 13 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 50.2 (55047) - http://www.bohemiancoding.com/sketch -->
+    <title>Group</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Desktop-Open-" transform="translate(-38.000000, -24.000000)" fill="#F77363" fill-rule="nonzero">
+            <g id="header" transform="translate(1.000000, 0.000000)">
+                <g id="Group-3" transform="translate(37.000000, 24.000000)">
+                    <g id="Group">
+                        <path d="M11.1364012,0 L1.56833938,0 C0.705675002,0 0,0.705675002 0,1.56833938 L0,21.622566 C0,22.4852304 0.705675002,23.1909054 1.56833938,23.1909054 L11.1364012,23.1909054 C11.9990656,23.1909054 12.7049997,22.4852304 12.7049997,21.622566 L12.7049997,1.56833938 C12.7047406,0.705675002 11.9990656,0 11.1364012,0 Z M6.35237031,21.8422475 C5.81301079,21.8422475 5.37338873,21.4023664 5.37338873,20.8632659 C5.37338873,20.3241654 5.81326984,19.8842843 6.35237031,19.8842843 C6.89147078,19.8842843 7.3313519,20.3241654 7.3313519,20.8632659 C7.3313519,21.4023664 6.89172984,21.8422475 6.35237031,21.8422475 Z M11.747779,18.8835418 L0.956961622,18.8835418 L0.956961622,2.04189808 L11.747779,2.04189808 L11.747779,18.8835418 Z" id="Shape"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
