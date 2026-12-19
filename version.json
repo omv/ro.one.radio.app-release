@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
+  "releaseNotes": "Initial release of One Radio",
+  "forceUpdate": false
+}
