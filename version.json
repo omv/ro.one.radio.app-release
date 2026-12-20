@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
+  "versionCode": 7,
+  "versionName": "1.6",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "One Radio v1.5: Replaced old bundled wallpapers with gradient.jpeg as the default background, removed the Reset button, and added Screensaver (Live) background mode powered by a single shared slideshow engine with configurable photo interval and smooth fade transitions between Home and Screensaver without changing the active photo.",
+  "releaseNotes": "One Radio v1.6: Fixed Remove-Favorite confirmation dialog closing immediately on TV remote long-press by swallowing held-key repeats and trailing KeyUp events, trapping D-pad focus inside the dialog, and making the backdrop non-focusable.",
   "forceUpdate": false
 }
