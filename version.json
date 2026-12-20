@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
+  "versionCode": 5,
+  "versionName": "1.4",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "One Radio v1.3: 80% smaller APK (3.13 MB via R8 + resource shrinking), built-in Android TV local wallpaper gallery, D-pad focus trap on dialogs, shared OkHttpClient, and playback/persistence bug fixes.",
+  "releaseNotes": "One Radio v1.4: Fixed custom wallpaper import (inJustDecodeBounds bug), unrestricted storage folder & image browser with USB/SD support and All Images mode, trapped D-pad focus inside picker, restored focus to Choose from device on close, visible TV focus borders on Settings buttons, and DPAD_LEFT always returns to active sidebar section.",
   "forceUpdate": false
 }
