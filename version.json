@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
+  "versionCode": 6,
+  "versionName": "1.5",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "One Radio v1.4: Fixed custom wallpaper import (inJustDecodeBounds bug), unrestricted storage folder & image browser with USB/SD support and All Images mode, trapped D-pad focus inside picker, restored focus to Choose from device on close, visible TV focus borders on Settings buttons, and DPAD_LEFT always returns to active sidebar section.",
+  "releaseNotes": "One Radio v1.5: Replaced old bundled wallpapers with gradient.jpeg as the default background, removed the Reset button, and added Screensaver (Live) background mode powered by a single shared slideshow engine with configurable photo interval and smooth fade transitions between Home and Screensaver without changing the active photo.",
   "forceUpdate": false
 }
