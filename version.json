@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "One Radio v1.6: Fixed Remove-Favorite confirmation dialog closing immediately on TV remote long-press by swallowing held-key repeats and trailing KeyUp events, trapping D-pad focus inside the dialog, and making the backdrop non-focusable.",
+  "releaseNotes": "One Radio v1.7: Entering the station carousel from any control (countries, Country/Favorites mode, bottom favorites strip, or + button) now always focuses the centered station; deleting or canceling a favorite keeps focus on an adjacent favorite (or + if empty) instead of jumping to the top country bar; removed the toast banner when deleting a favorite.",
   "forceUpdate": false
 }
