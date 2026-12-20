@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "Initial release of One Radio",
+  "releaseNotes": "One Radio v1.1: clean RDS formatting, smooth marquee, Regular typography, ISO country codes, remote numeric activation, and auto-update verification.",
   "forceUpdate": false
 }
