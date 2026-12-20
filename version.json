@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 4,
+  "versionName": "1.3",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "One Radio v1.2: exact carousel centering (3 & 5 logos), removed selector boxes (smooth scale-up on focus), and removed top country / bottom favorite indicator bars.",
+  "releaseNotes": "One Radio v1.3: 80% smaller APK (3.13 MB via R8 + resource shrinking), built-in Android TV local wallpaper gallery, D-pad focus trap on dialogs, shared OkHttpClient, and playback/persistence bug fixes.",
   "forceUpdate": false
 }
