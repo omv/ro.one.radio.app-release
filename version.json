@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "One Radio v1.7: Entering the station carousel from any control (countries, Country/Favorites mode, bottom favorites strip, or + button) now always focuses the centered station; deleting or canceling a favorite keeps focus on an adjacent favorite (or + if empty) instead of jumping to the top country bar; removed the toast banner when deleting a favorite.",
+  "releaseNotes": "One Radio v1.8: Lowered minSdk to 24 (Android 7.0 Nougat) and bundled the official Let's Encrypt ISRG Root X1 CA via network_security_config.xml for reliable HTTPS radio streams and APIs on Android 7 devices. Verified on Nexus 7 (Android 7.1.2 / API 25) and Google TV.",
   "forceUpdate": false
 }
