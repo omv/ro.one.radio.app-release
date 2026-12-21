@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
+  "versionCode": 10,
+  "versionName": "1.9",
   "apkUrl": "https://github.com/omv/ro.one.radio.app-release/raw/main/one-radio-release.apk",
-  "releaseNotes": "One Radio v1.8: Lowered minSdk to 24 (Android 7.0 Nougat) and bundled the official Let's Encrypt ISRG Root X1 CA via network_security_config.xml for reliable HTTPS radio streams and APIs on Android 7 devices. Verified on Nexus 7 (Android 7.1.2 / API 25) and Google TV.",
+  "releaseNotes": "One Radio v1.9: Upgraded station deduplication to merge same-stream-URL variants (including Shoutcast /; vs /stream) and smart normalized-name duplicates (diacritics, spaces, Radio/country affixes, double-letter spelling variants) while keeping distinct sub-stations separate. Auto-refreshes cached station lists via schemaVersion = 2.",
   "forceUpdate": false
 }
